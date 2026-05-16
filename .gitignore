@@ -1,0 +1,16 @@
+obj
+.gradle
+build
+*.apk
+*.aab
+*.ap_
+*.aab
+local.properties
+*.iml
+.idea
+.vscode
+*.log
+*.hprof
+.cxx
+*.keystore
+!gradle/wrapper/gradle-wrapper.jar
